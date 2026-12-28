@@ -1,5 +1,10 @@
 # ThresholdMonitor
 
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue)](https://github.com/TheBlueshiftHQ/ThresholdMonitor)
+[![Release](https://img.shields.io/github/v/release/TheBlueshiftHQ/ThresholdMonitor)](https://github.com/TheBlueshiftHQ/ThresholdMonitor/releases)
+
 Compact terminal system monitor with threshold coloring, top processes, and a two-column dashboard. Works on Windows and Linux.
 
 ## Features
