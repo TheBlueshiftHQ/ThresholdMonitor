@@ -1,0 +1,37 @@
+{
+  "UpdateInterval": 2,
+  "TopProcessCount": 5,
+  "ShowTemperatures": true,
+  "ShowThresholds": true,
+
+  "Thresholds": {
+    "CPU_Yellow": 70, "CPU_Red": 90,
+    "RAM_Yellow": 70, "RAM_Red": 90,
+    "Swap_Yellow": 50, "Swap_Red": 80,
+    "Disk_Yellow": 80, "Disk_Red": 95,
+    "Temp_Yellow": 70, "Temp_Red": 85
+  },
+
+  "Metrics": {
+    "CPU": true,
+    "RAM": true,
+    "Swap": true,
+    "Disk": true,
+    "DiskIO": true,
+    "Net": true,
+    "Uptime": true,
+    "Processes": true,
+    "Battery": true,
+    "PerCore": true,
+    "DiskPerPart": true
+  },
+
+  "Colors": {
+    "Reset": "\u001b[0m",
+    "Text": "\u001b[38;2;201;209;217m",
+    "Dim": "\u001b[38;2;102;102;102m",
+    "Yellow": "\u001b[38;2;212;160;23m",
+    "Red": "\u001b[38;2;217;83;79m",
+    "Green": "\u001b[38;2;80;200;120m"
+  }
+}
